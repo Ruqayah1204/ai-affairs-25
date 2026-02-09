@@ -1,7 +1,6 @@
-// picture-modal.tsx
 import { Dialog, DialogContent } from "./ui/dialog"
 import Image from "next/image"
-import { ChevronLeft, ChevronRight, X } from "lucide-react"
+import { ChevronLeft, ChevronRight } from "lucide-react"
 
 interface LightBoxModalProps {
     images: { src: string; alt: string }[]
