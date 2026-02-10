@@ -1,5 +1,3 @@
-import { Heart } from "lucide-react";
-
 export function Footer() {
   const currentYear = new Date().getFullYear();
 
@@ -25,7 +23,7 @@ export function Footer() {
             Aishah & Ibraheem 
           </p>
           <p className="font-montserrat text-white/50 text-sm pt-8">
-            © {currentYear} • Made with love ❤️
+            © {currentYear} Hyrosoft  • Made with love ❤️
           </p>
         </div>
       </div>

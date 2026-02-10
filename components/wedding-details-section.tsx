@@ -11,20 +11,17 @@ const details: Details[] = [
   {
     title: "Date & Time",
     Icon: "/images/icon-02.png",
-    // Icon: Calendar,
-    desc: "Saturday, 14th February 2026, 4:00 PM",
+    desc: "Saturday, 14th February 2026, 10:00 AM",
   },
   {
     title: "Venue",
     Icon: "/images/icon-03.png",
-    // Icon: MapPin,
     desc: "Ijebu Imushin Muslim Community Hall, Ogun State, Nigeria",
   },
   {
     title: "Reception",
     Icon: "/images/couple-line.png",
-    // Icon: ConciergeBell,
-    desc: "Immediately following the ceremony at the same venue",
+    desc: "Follows immediately at the same venue",
   },
 
 ]

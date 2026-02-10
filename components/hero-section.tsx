@@ -14,14 +14,14 @@ export function HeroSection() {
       {/* Content */}
       <div className="relative min-h-screen flex flex-col items-center justify-center px-4 py-20">
         <div className="text-center space-y-4 md:space-y-6 max-w-2xl">
-          <h1 className="font-playfair text-4xl sm:text-6xl md:text-7xl text-primary font-light tracking-wide">
+          <h1 className="font-playfair text-5xl sm:text-6xl md:text-7xl text-primary font-light tracking-wide">
             <span className="text-white">Aishah & Ibraheem</span>
           </h1>
-          <p className="font-montserrat text-lg sm:text-xl md:text-2xl text-background/60 font-light tracking-wide">
+          <p className="font-montserrat text-lg sm:text-xl md:text-lg text-background/60 font-light tracking-wide">
             A Celebration of Love
           </p>
           <div className="h-1 w-20 bg-linear-to-r rounded-full from-accent via-primary to-secondary mx-auto" />
-          <p className="font-montserrat text-base sm:text-lg text-background/60 max-w-xl">
+          <p className="font-montserrat text-base sm:text-lg text-background/60 max-w-xl mx-auto">
             Join us as we celebrate our union and share in this joyous occasion
           </p>
         </div>
